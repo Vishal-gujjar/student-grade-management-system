@@ -1,4 +1,4 @@
-# Student Grade Management System
+# Student Grade Management System | Web version [LIVE](https://student-grade-management-system-web.onrender.com) | [GitHub](https://github.com/Vishal-gujjar/student-grade-management-system-web)
 
 A command-line based **Student Grade Management System** developed using **Python**, **MySQL**, and **Object-Oriented Programming (OOP)**. The project manages a student's complete academic journey—from school education to multiple college degrees—through a single student account.
 
